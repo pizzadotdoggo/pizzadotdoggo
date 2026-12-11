@@ -208,12 +208,8 @@ Stalkers ↴
  ★ **Pedophiles**
 
  ★ **Zoophiles**
- 
- ★ **Racists**
 
- ★ **Homophobes**
-
- ★ **Transphobes**
+ ★ **T.R.A.S.H** (Transphobes, Racists, Ableists, Sexists, Homophobes)
 
  ★ **Harassers**
 
