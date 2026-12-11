@@ -223,6 +223,8 @@ Stalkers ↴
 
  ★ Xenosatanists
 
+ ★ This is really random but **Rick and Morty** if you like the show that is fine just **please** don't mention it or be a pony from that fandom around me. I try not to be bias about fandoms but trust me, I have reasons, It genuinely makes me uncomfy.
+
  ★ Any Other harmful groups
 
  ★★ Darkshippers are on thin ice !!  Unless I already know u ok? And please refrain from talking abt those themes in general. I get uncomfy VERY easy. ★★
