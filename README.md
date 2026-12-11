@@ -203,31 +203,31 @@ Stalkers ↴
 <details>
   <summary>☆DNI☆</summary> 
  
- ★ Anyone above 20 or under 12
+ ★ **Anyone above 20 or under 12**
  
- ★ Pedophiles
+ ★ **Pedophiles**
 
- ★ Zoophiles
+ ★ **Zoophiles**
  
- ★ Racists
+ ★ **Racists**
 
- ★ Homophobes
+ ★ **Homophobes**
 
- ★ Transphobes
+ ★ **Transphobes**
 
- ★ Harassers
+ ★ **Harassers**
 
- ★ Anti-Alterhumans
+ ★ **Anti-Alterhumans**
 
- ★ Radqueers
+ ★ **Radqueers**
 
- ★ Xenosatanists
+ ★ **Xenosatanists**
 
- ★ Rick and Morty Content (if you like the show that is fine just **please** don't mention it or be a pony from that fandom around me. I try not to be bias about fandoms and I know this is random but trust me, I have reasons, It genuinely makes me uncomfy.)
+ ★ **Rick and Morty Content** (if you like the show that is fine just **please** don't mention it or be a pony from that fandom around me. I try not to be bias about fandoms and I know this is random but trust me, I have reasons, It genuinely makes me uncomfy.)
 
- ★ Any Other harmful groups
+ ★ **Any Other harmful groups**
 
- ★★ Darkshippers are on thin ice !!  Unless I already know u ok? And please refrain from talking abt those themes in general. I get uncomfy VERY easy. ★★
+ ★★ **Darkshippers are on thin ice !!**  Unless I already know u ok? And please refrain from talking abt those themes in general. I get uncomfy VERY easy. ★★
 
  ☆I am chill with almost anyone really, I don't mind people with Neopronouns, Xenopronouns, or Therians, Furries, Fictkins, etc. I am basically alright as long as you aren't harming anyone or promoting any real world harm :D☆
 
