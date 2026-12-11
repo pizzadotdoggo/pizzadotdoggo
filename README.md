@@ -144,12 +144,6 @@ Stalkers ↴
 
   ★ The Spiderwick Chronicles
 
-  ★ Encanto
-
-  ★ Zombies
-
-  ★ Decendents
-
   ★ Dinosaur King
 
   ★ Yo-kai Watch
