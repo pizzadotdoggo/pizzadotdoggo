@@ -223,7 +223,7 @@ Stalkers ↴
 
  ★ Xenosatanists
 
- ★ This is really random but **Rick and Morty** if you like the show that is fine just **please** don't mention it or be a pony from that fandom around me. I try not to be bias about fandoms but trust me, I have reasons, It genuinely makes me uncomfy.
+ ★ This is really random but **Rick and Morty content** if you like the show that is fine just **please** don't mention it or be a pony from that fandom around me. I try not to be bias about fandoms but trust me, I have reasons, It genuinely makes me uncomfy.
 
  ★ Any Other harmful groups
 
